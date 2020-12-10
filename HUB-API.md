@@ -1,3 +1,5 @@
+_Original Documentation Created by Will "Don't Start Nothin, Won't Be Nothin" Sharp_
+
 ## In this article:
 
   * [Authentication](#security-and-authentication)
