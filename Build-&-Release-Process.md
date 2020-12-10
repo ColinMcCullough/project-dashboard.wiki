@@ -15,7 +15,6 @@
 * ALL devs with contributing code must PR RC branch
 * A review is only valid at the time it is done, if added commits or changes are made reviews will need to be redone
 * Please be SURE your branch is on staging and any dependencies are also documented and configured 
-* If there are failing elements in a story the story will not be retested until it is reviewed by Shannon and/or Johnny to make sure failing tests are relevant and indeed failing 
 
 ***
 
