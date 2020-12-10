@@ -5,7 +5,6 @@
   * [Story Completion and Acceptance Process](#story-completion-and-acceptance-process)
   * [Weekly RC Testing and Deploy Schedule](#weekly-rc-testing-and-deploy-schedule)
   * [Patch Release VS RC Followup](#patch-release-vs-rc-followup)
-  * [Helpful Links](#helpful-links)
 
 ***
 
@@ -60,10 +59,3 @@ _Stories that have Product Requirements and are ready to go will be in the `Read
 **RC Followup:** Anything that is flushed out during regression testing that needs to be added to or amended on the RC
 
 * Should we need this course of action these details will be included with normal release communication 
-
-***
-
-
-### Helpful Links
-* [Project Dashboard](https://stratypus.tk/dev/dashboard)
-* [Project Queue](https://stratypus.tk/queues)
